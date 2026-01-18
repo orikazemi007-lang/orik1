@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OA Rent-a-Car | Testimonials</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="bmTestimonials">
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">OA Rent-a-Car</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bmNavbar" aria-controls="bmNavbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="bmNavbar">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link active" href="services.html">Cars</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="team.html">Team</a></li>
+        <li class="nav-item"><a class="nav-link" href="testimonials.html">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="terms.html">Terms & Policies</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container mt-5 bm-testimonials">
+  <h1 class="text-center mb-4">Çfarë thonë klientët tanë</h1>
+
+ 
+  <div class="card mb-3" style="max-width: 700px; margin:auto;">
+    <div class="row g-0">
+      <div class="col-md-4">
+        <img src="img/photoo8.png" class="img-fluid rounded-start" alt="Klienti 1">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Arben H.</h5>
+          <p class="card-text" id="bmTest1">Shërbim fantastik! Makina luksoze dhe udhëtim i sigurt.</p>
+          <button class="btn btn-primary btn-sm" onclick="bmToggleText('bmTest1')">Lexo më shumë / Mbyll</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="card mb-3" style="max-width: 700px; margin:auto;">
+    <div class="row g-0">
+      <div class="col-md-4">
+        <img src="img/photoo1.png" class="img-fluid rounded-start" alt="Klienti 2">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Elira B.</h5>
+          <p class="card-text" id="bmTest2">Makina ishte shumë e rehatshme dhe çmimi i mirë.</p>
+          <button class="btn btn-primary btn-sm" onclick="bmToggleText('bmTest2')">Lexo më shumë / Mbyll</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="card mb-3" style="max-width: 700px; margin:auto;">
+    <div class="row g-0">
+      <div class="col-md-4">
+        <img src="img/photoo6.png" class="img-fluid rounded-start" alt="Klienti 3">
+      </div>
+      <div class="col-md-8">
+        <div class="card-body">
+          <h5 class="card-title">Valon K.</h5>
+          <p class="card-text" id="bmTest3">Rekomandoj me gjithë zemër! Përvojë shumë pozitive.</p>
+          <button class="btn btn-primary btn-sm" onclick="bmToggleText('bmTest3')">Lexo më shumë / Mbyll</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white text-center p-4 mt-5">
+  <p>© 2026 BM Rent-a-Car | All Rights Reserved</p>
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+function bmToggleText(id) {
+  const el = document.getElementById(id);
+  if(el.style.height === "auto" || el.style.height === "") {
+    el.style.height = "50px"; // minimizo
+    el.style.overflow = "hidden";
+  } else {
+    el.style.height = "auto"; // shfaq të plotë
+    el.style.overflow = "visible";
+  }
+}
+</script>
+</body>
+</html>
